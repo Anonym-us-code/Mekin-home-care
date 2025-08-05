@@ -1,0 +1,136 @@
+
+body{
+    background-color: rgb(86, 86, 201);
+}
+
+section.main{
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+div.servicelinks{
+    display: flex;
+    width: 70%;
+    margin: auto;
+    height: 80%;
+   background: linear-gradient(rgba(61, 41, 134, 0.7),rgba(7, 4, 95, 0.7)), url(images/hero.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center center;
+   background-attachment: fixed;
+    padding-right: 50px;
+    border-radius: 3px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+div.servicelinks ul{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    width: 50%;
+    list-style: none;
+}
+div.servicelinks ul li{
+    outline: 1px solid black;
+    padding:5px 15px;
+    width: fit-content;
+    border-radius: 3px;
+    text-align-last: justify;
+}
+div.servicelinks ul li a{
+    text-decoration: none;
+    color: aqua;
+}
+div.servicelinks div.explanations{
+    width: 70%;
+    outline: 1px solid black;
+    padding: 5px 10px;
+    border-radius: 3px;
+    text-align: center;
+}
+div.servicelinks div.explanations p{
+    color: rgb(169, 209, 209);
+    text-align: justify;
+    
+}
+div.servicelinks h2.slogan{
+    margin-bottom: 0;
+    margin-top: 50px;
+    font-family: cursive;
+    color: rgb(130, 130, 182);
+    display: none;
+}
+
+@media screen and (max-width:800px){
+    section.main{
+        height: fit-content;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        display: flex;
+    
+    }
+    div.servicelinks{
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        justify-content: space-between;
+        align-content: center;
+        align-items: center;
+        padding-right: 10px;
+        padding-bottom: 50px;
+    }
+    div.servicelinks ul{
+        flex-direction: row;
+        width: 100%;
+        flex-wrap: wrap;
+        align-content: center;
+        align-items: center;
+        justify-content: center;
+        column-gap: 10px;
+        margin-left: 0;
+        padding-left: 0;
+
+    }
+    div.servicelinks ul li a{
+        font-size: 14px;
+    }
+    div.servicelinks div.explanations h2{
+        font-size: 16px;
+    }
+    div.servicelinks div.explanations p{
+        font-size: 14px;
+    }
+    div.servicelinks h2.slogan{
+        display: block;
+    }
+    footer{
+        margin-bottom: 0;
+        bottom: 0;
+        position: absolute;
+        height: 20px;
+        width: 100%;
+    }
+}
+@media screen and (max-width:650px) {
+    div.servicelinks ul li{
+    outline: 1px solid black;
+    padding:5px 15px;
+    width: 100px;
+    border-radius: 3px;
+    text-align-last: center;
+    text-align: center;
+}
+div.servicelinks ul li a{
+    text-decoration: none;
+    color: aqua;
+    font-size: 10px;
+    line-height: 0px;
+    text-align: center;
+}
+  div.servicelinks div.explanations p{
+        font-size: 12px;
+    }
+}
